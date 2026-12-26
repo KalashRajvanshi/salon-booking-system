@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Login | Salon Booking</title>
+
+    <link rel="stylesheet"
+          th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <h2>Customer Login</h2>
+
+    <p>Welcome back! Login to book your salon appointment.</p>
+
+    <form action="#" method="post">
+
+        <input type="text"
+               name="username"
+               placeholder="Enter Email or Mobile Number"
+               autocomplete="username"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Enter your password"
+               autocomplete="current-password"
+               required>
+
+        <button type="submit">
+            Login as Customer
+        </button>
+
+    </form>
+
+    <p>
+        Don't have an account?
+        <a th:href="@{/signup/customer}">Register Here</a>
+    </p>
+
+    <p>
+        <a th:href="@{/}">Back to Home</a>
+    </p>
+
+</div>
+
+</body>
+</html>

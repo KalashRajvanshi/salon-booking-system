@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register Your Salon</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <h2>Register Your Salon</h2>
+
+    <form th:action="@{/signup/owner}" method="post">
+
+        <input type="text"
+               name="ownerName"
+               placeholder="Owner Full Name"
+               required>
+
+        <input type="text"
+               name="salonName"
+               placeholder="Salon Name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Business Email"
+               required>
+
+        <input type="tel"
+               name="phone"
+               placeholder="Contact Number"
+               required>
+
+        <input type="text"
+               name="address"
+               placeholder="Salon Address"
+               required>
+
+        <input type="text"
+               name="city"
+               placeholder="City"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Create Password"
+               required>
+
+        <input type="password"
+               name="confirmPassword"
+               placeholder="Confirm Password"
+               required>
+
+        <button type="submit">
+            Register Salon
+        </button>
+
+    </form>
+
+    <p>
+        Already registered?
+        <a th:href="@{/login/owner}">Login as Salon Owner</a>
+    </p>
+
+
+    <p th:if="${error}"
+       th:text="${error}"
+       style="color: red;">
+    </p>
+
+</div>
+
+</body>
+</html>

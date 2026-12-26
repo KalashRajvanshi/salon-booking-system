@@ -1,13 +1,117 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org">
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Salon Booking System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="/css/style.css"
+          th:href="@{/css/style.css}">
 </head>
+
 <body>
 
-<h1>Welcome to Salon Booking System</h1>
+<!-- Navigation Bar -->
+<nav class="navbar">
 
-<p>Book your favourite salon services online.</p>
+    <div class="logo">SalonBooking</div>
+
+    <div class="nav-links">
+
+        <a th:href="@{/}">Home</a>
+
+        <a th:href="@{/services}">Services</a>
+
+        <a th:href="@{/booking}">Book Appointment</a>
+
+        <!-- Login Dropdown -->
+        <div class="dropdown">
+
+            <a href="#" class="login-btn">Login ▼</a>
+
+            <div class="dropdown-content">
+
+                <a th:href="@{/login/customer}">
+                    Login as Customer
+                </a>
+
+                <a th:href="@{/login/owner}">
+                    Login as Salon Owner
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Signup Dropdown -->
+        <div class="dropdown">
+
+            <a href="#" class="signup-btn">Sign Up ▼</a>
+
+            <div class="dropdown-content">
+
+                <a th:href="@{/signup/customer}">
+                    Register as Customer
+                </a>
+
+                <a th:href="@{/signup/owner}">
+                    Register Your Salon
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <h1>Welcome to Salon Booking System</h1>
+
+    <p>
+        Discover professional beauty and grooming services.
+        Book your appointment online with ease.
+    </p>
+
+    <a th:href="@{/booking}" class="btn">
+        Book Appointment
+    </a>
+
+</section>
+
+<!-- Services Section -->
+<section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>Haircut</h3>
+            <p>Professional hair styling and cutting.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Facial</h3>
+            <p>Relaxing facial and skincare treatments.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Hair Spa</h3>
+            <p>Refresh and nourish your hair.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Salon Booking System</p>
+</footer>
 
 </body>
 </html>
