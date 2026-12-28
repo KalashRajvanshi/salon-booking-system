@@ -16,26 +16,11 @@ public class HomeController {
         return "index";
     }
 
-    @GetMapping("/signup/customer")
-    public String signupCustomer(Model model) {
-        model.addAttribute("message",
-                "Sign up customer!");
-        return "customer-signup";
-    }
 
-    @GetMapping("/signup/owner")
-    public String signupOwner(Model model) {
-        model.addAttribute("message",
-                "Sign up owner!");
-        return "owner-signup";
-    }
 
-    @GetMapping("/login/customer")
-    public String loginCustomer(Model model) {
-        model.addAttribute("message",
-                "Login customer!");
-        return "customer-login";
-    }
+
+
+
 
     @GetMapping("/login/owner")
     public String loginOwner(Model model) {
@@ -43,5 +28,19 @@ public class HomeController {
                 "Login owner!");
         return "owner-login";
     }
+
+//    @GetMapping("/customer/dashboard")
+//    public String customerDashboard(Model model) {
+//        model.addAttribute("message",
+//                "Customer Dashboard!");
+//        return "customer-dashboard";
+//    }
+
+//    @GetMapping("/owner/dashboard")
+//    public String ownerDashboard(Model model) {
+//        model.addAttribute("message",
+//                "Owner Dashboard!");
+//        return "owner-dashboard";
+//    }
 
 }

@@ -3,7 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Customer Login | Salon Booking</title>
 
@@ -19,31 +20,49 @@
 
     <p>Welcome back! Login to book your salon appointment.</p>
 
-    <form action="#" method="post">
+    <!-- Error message for invalid login -->
+    <p th:if="${error}"
+       th:text="${error}"
+       style="color: red;">
+    </p>
 
+    <!-- Customer Login Form -->
+    <form th:action="@{/login/customer}" method="post">
+
+        <!-- CSRF token when Spring Security is enabled -->
+        <input type="hidden"
+               th:if="${_csrf != null}"
+               th:name="${_csrf.parameterName}"
+               th:value="${_csrf.token}">
+
+        <!-- Email or Mobile Number -->
         <input type="text"
-               name="username"
+               name="identifier"
                placeholder="Enter Email or Mobile Number"
                autocomplete="username"
                required>
 
+        <!-- Password -->
         <input type="password"
                name="password"
                placeholder="Enter your password"
                autocomplete="current-password"
                required>
 
+        <!-- Login Button -->
         <button type="submit">
             Login as Customer
         </button>
 
     </form>
 
+    <!-- Registration Link -->
     <p>
         Don't have an account?
         <a th:href="@{/signup/customer}">Register Here</a>
     </p>
 
+    <!-- Home Link -->
     <p>
         <a th:href="@{/}">Back to Home</a>
     </p>

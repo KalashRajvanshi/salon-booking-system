@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Salon Owner Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Salon Owner Panel</h2>
+
+    <div class="nav-links">
+        <a th:href="@{/owner/dashboard}">Dashboard</a>
+        <a th:href="@{/owner/salon}">My Salon</a>
+        <a th:href="@{/owner/services}">Manage Services</a>
+        <a th:href="@{/owner/appointments}">Appointments</a>
+        <a th:href="@{/logout}">Logout</a>
+    </div>
+</div>
+
+<div class="dashboard">
+
+    <h1>Welcome, Salon Owner!</h1>
+    <p>Manage your salon business from one place.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Manage Salon</h3>
+            <p>Update your salon information.</p>
+            <a th:href="@{/owner/salon}">Manage</a>
+        </div>
+
+        <div class="card">
+            <h3>Manage Services</h3>
+            <p>Add or update salon services and prices.</p>
+            <a th:href="@{/owner/services}">Manage</a>
+        </div>
+
+        <div class="card">
+            <h3>Appointments</h3>
+            <p>View customer booking requests.</p>
+            <a th:href="@{/owner/appointments}">View Bookings</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

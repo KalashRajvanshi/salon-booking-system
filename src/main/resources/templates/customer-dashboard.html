@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Customer Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Salon Booking</h2>
+
+    <div class="nav-links">
+        <a th:href="@{/customer/dashboard}">Home</a>
+        <a th:href="@{/customer/salons}">Explore Salons</a>
+        <a th:href="@{/customer/appointments}">My Appointments</a>
+        <a th:href="@{/customer/profile}">My Profile</a>
+        <a th:href="@{/logout}">Logout</a>
+    </div>
+</div>
+
+<div class="dashboard">
+
+    <h1>Welcome to Salon Booking!</h1>
+    <p>Find your perfect salon and book your next appointment.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Explore Salons</h3>
+            <p>Discover salons near you.</p>
+            <a th:href="@{/customer/salons}">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>Book Appointment</h3>
+            <p>Book your favorite salon services.</p>
+            <a th:href="@{/customer/salons}">Book Now</a>
+        </div>
+
+        <div class="card">
+            <h3>My Appointments</h3>
+            <p>View your upcoming bookings.</p>
+            <a th:href="@{/customer/appointments}">View</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
